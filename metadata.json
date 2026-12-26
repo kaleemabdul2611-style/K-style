@@ -1,0 +1,6 @@
+{
+  "name": "KMARTSTYLE Studio",
+  "description": "Design editor and template marketplace with a real-time voice ordering trainer, neighborhood coffee roastery waitlist, and Gmail integration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
